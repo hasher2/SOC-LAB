@@ -1,0 +1,1 @@
+I generated a standard Metasploit Meterpreter reverse-TCP payload and ran it against a monitored Windows endpoint. Layered defenses stopped it: the payload was blocked, no Meterpreter session was established, and Elastic Security raised 10 alerts correctly classifying the file as Windows.Trojan.Metasploit.
